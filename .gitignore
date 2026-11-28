@@ -17,3 +17,9 @@ target/
 
 # Logs
 *.log
+
+# Eclipse build output
+bin/
+
+# Java compiled files
+*.class
